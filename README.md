@@ -27,7 +27,7 @@ Maintained by [Hana Seami](https://github.com/hanaseami), engineer, Singapore. L
 | CodeSandbox | About 40 VM-credit hours/month | VMs hibernate; no dedicated public IP |
 | Google Colab | Free T4 GPU, up to ~12 hours per runtime | Disk wiped on recycle |
 | Hugging Face | Free models and Spaces | Good for demos |
-| [Free-Hosting.org](https://free-hosting.org) | Shared web hosting: 5 GB disk, unlimited bandwidth, 50,000 hits/day, PHP 8.2, MySQL, free SSL, free subdomain | No | Not a VPS: no root/SSH/custom ports, no email accounts; fair-use suspension; inactive accounts may be suspended |
+| [Free-Hosting.org](https://free-hosting.org) | Shared web hosting: 5 GB disk, unlimited bandwidth, 50,000 hits/day, PHP 8.2, MySQL, free SSL, free subdomain | No card. Not a VPS: no root/SSH/custom ports, no email accounts; fair-use suspension; inactive accounts may be suspended |
 | Cloudflare Workers / Pages | Free tier hosting | Not a VPS |
 
 ## Checker
